@@ -1,5 +1,4 @@
 patient = ("P001", "Ahmed", 25, 1.75, 70.5)
-
 print("Tuple complet :", patient)
 print("Identifiant :", patient[0])
 print("Nom :", patient[1])
